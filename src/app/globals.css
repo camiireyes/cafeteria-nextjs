@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+/* Colores y tipografías del sitio. Cada --color-x crea clases como bg-x y text-x. */
+@theme inline {
+  --color-leaf: #12322b;
+  --color-leaf-soft: #1d463d;
+  --color-mist: #edf3ef;
+  --color-marigold: #f5ab1e;
+  --color-cherry: #ad2331;
+  --font-sans: var(--font-figtree);
+  --font-display: var(--font-bricolage);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--color-mist);
+  color: var(--color-leaf);
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-cherry);
+  outline-offset: 3px;
+}
+
+.on-dark :focus-visible {
+  outline-color: var(--color-marigold);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
